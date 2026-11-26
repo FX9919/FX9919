@@ -1,4 +1,6 @@
-<p align="left">Welcome to my GitHub 🫡<br>I am learning programming and sharing my projects here.<br>Always trying to improve my coding skills.</p>
+<p align="left"># Hey, I'm Fatimah!🫡<br>
+I'm interested in programming, AI, and exploring how technology works.
+<br>I enjoy working on different projects, experimenting with new ideas, and sharing what I learn along the way.</p>
 
 ###
 
