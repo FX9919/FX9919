@@ -1,4 +1,4 @@
-<p align="left"># Hey, I'm Fatimah!🫡<br>
+<p align="left">Hey, I'm Fatimah!🫡<br>
 I'm interested in programming, AI, and exploring how technology works.
 <br>I enjoy working on different projects, experimenting with new ideas, and sharing what I learn along the way.</p>
 
